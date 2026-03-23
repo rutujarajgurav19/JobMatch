@@ -1,0 +1,9 @@
+export { Hero } from './Hero';
+export { Stats } from './Stats';
+export { Features } from './Features';
+export { TrustedBy } from './TrustedBy';
+export { FeaturedJobs } from './FeaturedJobs';
+export { Testimonials } from './Testimonials';
+export { FAQ } from './FAQ';
+export { CTA } from './CTA';
+export { Footer } from './Footer';
